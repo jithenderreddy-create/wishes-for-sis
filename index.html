@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>🎂 Happy Birthday Teju Akka 👸🏻 🎉</title>
+    <meta name="description" content="A special birthday surprise for Tej" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700;800;900&family=Great+Vibes&family=Satisfy&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- ==================== PAGE 1: BIRTHDAY CELEBRATION ==================== -->
+    <div id="page-1" class="page active-page">
+        <div class="birthday-bg"></div>
+        <canvas id="confetti-canvas"></canvas>
+        <div class="balloons-container" id="balloons-container"></div>
+
+        <div class="birthday-content">
+            <div class="cake-wrapper">
+                <img src="cake1.jpeg" alt="Birthday Cake" class="cake-img" />
+                <div class="cake-glow"></div>
+            </div>
+
+            <div class="hbd-text-wrapper">
+                <div class="hbd-line1">🎉 Happy Birthday 🎉</div>
+                <div class="hbd-name">Tejeswini Akka</div>
+            </div>
+
+            <div class="wishes-section">
+                <p class="wishes-text">
+                    <strong>Wishing you the most wonderful birthday filled with love, laughter, and all the happiness in
+                        the world! 🎂✨
+                        May this new year of your life bring you incredible adventures, beautiful memories, and endless
+                        joy.
+                        You deserve all the best things life has to offer! 🥳🎈💖</strong>
+                </p>
+            </div>
+
+            <button class="action-btn gradient-btn-1" id="btn-to-gallery" onclick="switchPage('page-1','page-2')">
+                <span>🎁 Ready for Surprise</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- ==================== PAGE 2: PHOTO GALLERY ==================== -->
+    <div id="page-2" class="page">
+        <div class="page-bg gallery-bg"></div>
+        <div class="page-scroll-content">
+            <h2 class="section-title neon-text-pink">✨ Moments of Joy ✨</h2>
+            <p class="gallery-subtitle">Celebrating with you the most beautiful bond in the world — <strong>Brother &
+                    Sister</strong> 💕<br>Happy Birthday to the best akka ever! 🎂🥳</p>
+            <div class="gallery-grid" id="gallery-grid">
+                <div class="gallery-item glow-pink">
+                    <img src="gallery-1.jpeg" alt="Memory 1" />
+                    <div class="gallery-caption caption-pink">My forever partner in crime 💗</div>
+                </div>
+                <div class="gallery-item glow-purple">
+                    <img src="gallery-2.png" alt="Memory 2" />
+                    <div class="gallery-caption caption-purple">The bond that no one can break 💜</div>
+                </div>
+                <div class="gallery-item glow-cyan">
+                    <img src="gallery-3.jpg" alt="Memory 3" />
+                    <div class="gallery-caption caption-cyan">Your smile is my favourite view ✨</div>
+                </div>
+                <div class="gallery-item glow-gold">
+                    <img src="gallery-4.jpg" alt="Memory 4" />
+                    <div class="gallery-caption caption-gold">Best akka in the entire universe 🌟</div>
+                </div>
+                <div class="gallery-item glow-magenta">
+                    <img src="gallery-5.jpg" alt="Memory 5" />
+                    <div class="gallery-caption caption-magenta">Every moment with you is magic 🎉</div>
+                </div>
+                <div class="gallery-item glow-blue">
+                    <img src="gallery-6.jpg" alt="Memory 6" />
+                    <div class="gallery-caption caption-blue">Love you to the moon & back 💖</div>
+                </div>
+            </div>
+            <p class="gallery-footer-text">Every moment with you is a memory I treasure forever. You're not just my
+                sister — you're my world! 🌍💖</p>
+            <button class="action-btn gradient-btn-2" onclick="switchPage('page-2','page-3')">
+                <span>💌 Letter for You</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- ==================== PAGE 3: LETTER / ENVELOPE ==================== -->
+    <div id="page-3" class="page">
+        <div class="page-bg letter-bg"></div>
+        <canvas id="hearts-canvas"></canvas>
+
+        <div class="page-scroll-content letter-page-content">
+            <!-- Envelope -->
+            <div class="envelope-container" id="envelope-container">
+                <div class="envelope" id="envelope">
+                    <div class="envelope-flap" id="envelope-flap"></div>
+                    <div class="envelope-body">
+                        <div class="envelope-heart">💌</div>
+                        <p class="envelope-label">Tap to open</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Letter (hidden initially) -->
+            <div class="letter-container" id="letter-container" style="display:none;">
+                <div class="letter-paper">
+                    <div class="letter-header">
+                        <div class="letter-hbd">Happy Birthday, My World! 🌍</div>
+                        <div class="letter-name-glow">Teju Akka👸🏻</div>
+                    </div>
+                    <div class="letter-body">
+                        <p class="letter-greeting">My dearest Akka 💖</p>
+                        <p> Words are not enough to describe how much you mean to me. You are not just my sister —
+                            you are my home, my comfort, my safe place, and my whole world. Every day is brighter
+                            just because you exist in it.🐻Teddy👸🏻Akka🫀</p>
+                        <p>You have always been there for me — in every laugh, every tear, every silly moment and
+                            every hard one. I am the luckiest person alive to have a sister like you. You make me
+                            feel loved in ways I cannot even put into words.🫶🏻🥰💫</p>
+                        <p>"On your special day, I wish you a life overflowing with happiness, beautiful surprises,
+                            and all the love you so freely give to others. You deserve the absolute best, always akka.
+                            Never forget — <strong>"you are my world and I love you more than everything
+                                TEDDY".🪷✨🥰</strong>
+                        </p>
+                        <div class="letter-quote">
+                            <em>🌈"A sister is a part of childhood that can never be lost — and you Akka,
+                                are the most magical part of mine. Shine on, forever and ever Akka.💫⭐"</em>
+                        </div>
+                        <p class="letter-sign">Your little brother(Jithu), always & forever akka😎💝</p>
+                    </div>
+                </div>
+                <button class="action-btn gradient-btn-3" onclick="switchPage('page-3','page-4')">
+                    <span>🧩Solve & Get Surprise</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== PAGE 4: PUZZLE ==================== -->
+    <div id="page-4" class="page">
+        <div class="page-bg puzzle-bg"></div>
+        <canvas id="fireworks-canvas"></canvas>
+
+        <div class="page-scroll-content puzzle-page-content">
+            <!-- Puzzle Section -->
+            <div class="puzzle-section" id="puzzle-section">
+                <h2 class="section-title neon-text-cyan">🧩 Solve the Puzzle!</h2>
+                <p class="puzzle-hint">Rearrange the tiles to reveal the surprise image</p>
+                <div class="puzzle-board" id="puzzle-board"></div>
+                <div class="puzzle-controls">
+                    <div class="puzzle-moves">Moves: <span id="move-count">0</span></div>
+                    <button class="hint-btn" id="hint-btn">💡 Hint</button>
+                </div>
+            </div>
+
+            <!-- Celebration (hidden) -->
+            <div class="celebration-section" id="celebration-section" style="display:none;">
+                <div class="solved-image-wrapper" id="solved-image-wrapper">
+                    <img src="puzzle1.jpeg" alt="Surprise!" class="solved-image" />
+                </div>
+                <div class="celebration-text">
+                    <div class="celeb-line1">🎉 Once Again 🎉</div>
+                    <div class="celeb-line2">Happy Birthday</div>
+                    <div class="celeb-name">Teju Akka</div>
+                </div>
+                <button class="action-btn gradient-btn-4" id="btn-how-is-it" onclick="switchPage('page-4','page-5')">
+                    <span>💬 How is it?</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== PAGE 5: SEND MESSAGE ==================== -->
+    <div id="page-5" class="page">
+        <div class="page-bg message-bg"></div>
+        <canvas id="sparkle-canvas"></canvas>
+
+        <div class="page-scroll-content">
+            <div class="message-card">
+                <div class="msg-emoji">💝</div>
+                <h2 class="msg-title">Did You Like the Surprise?</h2>
+                <p class="msg-subtitle">Send a little thank-you note!</p>
+
+                <div class="msg-preview">
+                    <p><strong>To:</strong> jitendrareddyvari@gmail.com</p>
+                    <hr>
+                    <p><strong>Subject:</strong> 🎂 Thank You for the Birthday Surprise! 💖</p>
+                    <hr>
+                    <p class="msg-body-preview">
+                        Hey dear brother! 🌟<br><br>
+                        Thank you so so much for this beautiful birthday surprise! It truly made my day so special and
+                        memorable.
+                        I loved every bit of it — the gallery, the letter, the puzzle, everything! 🎉🎈<br><br>
+                        You really put so much effort and love into this, and I can't stop smiling!
+                        This is one of the best birthday gifts I've ever received. 💕<br><br>
+                        Thank you for making me feel so loved and special! You're the best! 🥰✨<br><br>
+                        With lots of love,<br>
+                        Tejaswini 💖
+                    </p>
+                </div>
+
+                <a class="action-btn gradient-btn-5" id="send-email-btn"
+                    href="mailto:jitendrareddyvari@gmail.com?subject=🎂 Thank You for the Birthday Surprise! 💖&body=Hey! 🌟%0A%0AThank you so so much for this beautiful birthday surprise! It truly made my day so special and memorable. I loved every bit of it — the gallery, the letter, the puzzle, everything! 🎉🎈%0A%0AYou really put so much effort and love into this, and I can't stop smiling! This is one of the best birthday gifts I've ever received. 💕%0A%0AThank you for making me feel so loved and special! You're the best! 🥰✨%0A%0AWith lots of love,%0ATej 💖"
+                    target="_blank">
+                    <span>📧 Send Thank you 🤩</span>
+                </a>
+
+                <button class="action-btn gradient-btn-2 mt-20" onclick="switchPage('page-5','page-6')">
+                    <span>Continue 🥳</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== PAGE 6: FAREWELL / LAST NOTE ==================== -->
+    <div id="page-6" class="page">
+        <canvas id="stars-canvas"></canvas>
+        <div class="floating-elements" id="floating-elements"></div>
+
+        <div class="card-container">
+            <div class="card">
+                <div class="cat-image">
+                    <img src="cute-cat.png" alt="Cute cat holding heart" />
+                </div>
+                <h1 class="card-text">
+                    Before you leave... I have<br>one last thing to say.
+                </h1>
+                <button class="cta-button" id="open-note-btn">
+                    <span class="btn-emoji">💌</span>
+                    <span class="btn-text">Open My Last Note</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
